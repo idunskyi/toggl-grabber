@@ -1,36 +1,396 @@
 {
-  "generated_at": "2026-12-18T18:28:01.273024+00:00",
-  "range_start": "2026-12-11",
-  "range_end": "2026-12-18",
+  "generated_at": "2026-12-25T19:28:51.298472+00:00",
+  "range_start": "2026-12-18",
+  "range_end": "2026-12-25",
   "project_filter": "all",
-  "total_hours": 32.38,
+  "total_hours": 39.12,
   "by_project": [
     {
       "project": "Demigos",
       "client": "Demigos",
-      "hours": 26.66,
-      "entry_count": 62
+      "hours": 23.6,
+      "entry_count": 31
     },
     {
       "project": "SaaS",
       "client": null,
-      "hours": 2.64,
-      "entry_count": 3
+      "hours": 8.84,
+      "entry_count": 5
     },
     {
       "project": "Self R&D",
       "client": null,
-      "hours": 2.01,
-      "entry_count": 4
+      "hours": 4.46,
+      "entry_count": 5
     },
     {
       "project": "Aquapark",
       "client": null,
-      "hours": 1.07,
-      "entry_count": 3
+      "hours": 2.22,
+      "entry_count": 9
     }
   ],
   "raw_entries": [
+    {
+      "start": "2026-12-25T14:05:18+00:00",
+      "stop": "2026-12-25T15:27:55+00:00",
+      "hours": 1.38,
+      "project": "SaaS",
+      "client": null,
+      "description": "Building the Keep the Town Lit concept"
+    },
+    {
+      "start": "2026-12-25T11:44:00+00:00",
+      "stop": "2026-12-25T11:47:06+00:00",
+      "hours": 0.05,
+      "project": "Aquapark",
+      "client": null,
+      "description": ""
+    },
+    {
+      "start": "2026-12-25T10:40:00+00:00",
+      "stop": "2026-12-25T11:43:52+00:00",
+      "hours": 1.06,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Cosmic Compass - making AI brain"
+    },
+    {
+      "start": "2026-12-25T09:59:22+00:00",
+      "stop": "2026-12-25T10:38:01+00:00",
+      "hours": 0.64,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Demigos marketing"
+    },
+    {
+      "start": "2026-12-25T07:20:00+00:00",
+      "stop": "2026-12-25T07:45:00+00:00",
+      "hours": 0.42,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Demigos marketing"
+    },
+    {
+      "start": "2026-12-25T02:02:04+00:00",
+      "stop": "2026-12-25T02:52:51+00:00",
+      "hours": 0.85,
+      "project": "SaaS",
+      "client": null,
+      "description": "Building the Keep the Town Lit concept"
+    },
+    {
+      "start": "2026-12-24T17:35:11+00:00",
+      "stop": "2026-12-24T17:53:40+00:00",
+      "hours": 0.31,
+      "project": "Aquapark",
+      "client": null,
+      "description": ""
+    },
+    {
+      "start": "2026-12-24T14:36:14+00:00",
+      "stop": "2026-12-24T15:20:22+00:00",
+      "hours": 0.74,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Closing Scoop - finalize Phase 0 step"
+    },
+    {
+      "start": "2026-12-24T12:12:27+00:00",
+      "stop": "2026-12-24T13:03:54+00:00",
+      "hours": 0.86,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Closing Scoop - finalize Phase 0 step"
+    },
+    {
+      "start": "2026-12-24T09:00:00+00:00",
+      "stop": "2026-12-24T11:00:00+00:00",
+      "hours": 2.0,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Meeting with Mira on conference"
+    },
+    {
+      "start": "2026-12-24T02:24:10+00:00",
+      "stop": "2026-12-24T04:08:05+00:00",
+      "hours": 1.73,
+      "project": "SaaS",
+      "client": null,
+      "description": "Building the Keep the Town Lit concept"
+    },
+    {
+      "start": "2026-12-23T15:22:08+00:00",
+      "stop": "2026-12-23T17:22:37+00:00",
+      "hours": 2.01,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Closing Scoop - finalize Phase 0 step"
+    },
+    {
+      "start": "2026-12-23T15:21:50+00:00",
+      "stop": "2026-12-23T15:21:52+00:00",
+      "hours": 0.0,
+      "project": "Aquapark",
+      "client": null,
+      "description": ""
+    },
+    {
+      "start": "2026-12-23T13:58:54+00:00",
+      "stop": "2026-12-23T14:28:20+00:00",
+      "hours": 0.49,
+      "project": "Aquapark",
+      "client": null,
+      "description": ""
+    },
+    {
+      "start": "2026-12-23T12:52:01+00:00",
+      "stop": "2026-12-23T13:06:08+00:00",
+      "hours": 0.24,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Closing Scoop - next steps"
+    },
+    {
+      "start": "2026-12-23T11:19:07+00:00",
+      "stop": "2026-12-23T11:20:24+00:00",
+      "hours": 0.02,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Cosmic Compass - making AI brain"
+    },
+    {
+      "start": "2026-12-23T11:10:35+00:00",
+      "stop": "2026-12-23T11:14:09+00:00",
+      "hours": 0.06,
+      "project": "Aquapark",
+      "client": null,
+      "description": ""
+    },
+    {
+      "start": "2026-12-23T09:37:56+00:00",
+      "stop": "2026-12-23T11:08:11+00:00",
+      "hours": 1.5,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Cosmic Compass - making AI brain"
+    },
+    {
+      "start": "2026-12-23T07:57:52+00:00",
+      "stop": "2026-12-23T09:14:34+00:00",
+      "hours": 1.28,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Closing Scoop - next steps"
+    },
+    {
+      "start": "2026-12-23T07:50:58+00:00",
+      "stop": "2026-12-23T07:55:15+00:00",
+      "hours": 0.07,
+      "project": "Aquapark",
+      "client": null,
+      "description": ""
+    },
+    {
+      "start": "2026-12-23T02:28:25+00:00",
+      "stop": "2026-12-23T04:07:53+00:00",
+      "hours": 1.66,
+      "project": "SaaS",
+      "client": null,
+      "description": "Building the Keep the Town Lit concept"
+    },
+    {
+      "start": "2026-12-22T17:52:48+00:00",
+      "stop": "2026-12-22T18:07:22+00:00",
+      "hours": 0.24,
+      "project": "Aquapark",
+      "client": null,
+      "description": ""
+    },
+    {
+      "start": "2026-12-22T17:29:33+00:00",
+      "stop": "2026-12-22T18:02:57+00:00",
+      "hours": 0.56,
+      "project": "Aquapark",
+      "client": null,
+      "description": ""
+    },
+    {
+      "start": "2026-12-22T16:53:30+00:00",
+      "stop": "2026-12-22T17:19:35+00:00",
+      "hours": 0.43,
+      "project": "Aquapark",
+      "client": null,
+      "description": ""
+    },
+    {
+      "start": "2026-12-22T15:36:12+00:00",
+      "stop": "2026-12-22T16:53:22+00:00",
+      "hours": 1.29,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "SEO for AI governance"
+    },
+    {
+      "start": "2026-12-22T15:34:07+00:00",
+      "stop": "2026-12-22T15:35:52+00:00",
+      "hours": 0.03,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Closing Scoop - review requirements"
+    },
+    {
+      "start": "2026-12-22T15:19:41+00:00",
+      "stop": "2026-12-22T15:33:16+00:00",
+      "hours": 0.23,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Sell code"
+    },
+    {
+      "start": "2026-12-22T15:15:57+00:00",
+      "stop": "2026-12-22T15:19:27+00:00",
+      "hours": 0.06,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Closing Scoop - review requirements"
+    },
+    {
+      "start": "2026-12-22T14:25:11+00:00",
+      "stop": "2026-12-22T15:10:27+00:00",
+      "hours": 0.75,
+      "project": "Self R&D",
+      "client": null,
+      "description": "\u041a\u043b\u044e\u0447\u043e\u0432\u0430 \u0446\u0456\u043d\u043d\u0456\u0441\u0442\u044c - \u043d\u0430\u0432\u0447\u0430\u043d\u043d\u044f"
+    },
+    {
+      "start": "2026-12-22T14:22:59+00:00",
+      "stop": "2026-12-22T14:24:58+00:00",
+      "hours": 0.03,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Closing Scoop - review requirements"
+    },
+    {
+      "start": "2026-12-22T14:06:21+00:00",
+      "stop": "2026-12-22T14:22:55+00:00",
+      "hours": 0.28,
+      "project": "Self R&D",
+      "client": null,
+      "description": "\u041a\u043b\u044e\u0447\u043e\u0432\u0430 \u0446\u0456\u043d\u043d\u0456\u0441\u0442\u044c - \u043d\u0430\u0432\u0447\u0430\u043d\u043d\u044f"
+    },
+    {
+      "start": "2026-12-22T12:07:28+00:00",
+      "stop": "2026-12-22T13:48:59+00:00",
+      "hours": 1.69,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Research ICP"
+    },
+    {
+      "start": "2026-12-22T11:31:49+00:00",
+      "stop": "2026-12-22T12:06:08+00:00",
+      "hours": 0.57,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Outreach planning for demigos"
+    },
+    {
+      "start": "2026-12-22T10:50:36+00:00",
+      "stop": "2026-12-22T11:31:47+00:00",
+      "hours": 0.69,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Outreach planning for demigos"
+    },
+    {
+      "start": "2026-12-21T16:59:15+00:00",
+      "stop": "2026-12-21T18:04:25+00:00",
+      "hours": 1.09,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Closing Scoop - review requirements"
+    },
+    {
+      "start": "2026-12-21T16:23:03+00:00",
+      "stop": "2026-12-21T16:54:20+00:00",
+      "hours": 0.52,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Cosmic Compass - Call with Aline's partners"
+    },
+    {
+      "start": "2026-12-21T15:35:42+00:00",
+      "stop": "2026-12-21T16:20:45+00:00",
+      "hours": 0.75,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Closing Scoop - review requirements"
+    },
+    {
+      "start": "2026-12-21T11:12:23+00:00",
+      "stop": "2026-12-21T12:37:32+00:00",
+      "hours": 1.42,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Cosmic Compass - making AI brain"
+    },
+    {
+      "start": "2026-12-21T10:42:22+00:00",
+      "stop": "2026-12-21T11:06:24+00:00",
+      "hours": 0.4,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "LMS development"
+    },
+    {
+      "start": "2026-12-21T10:08:38+00:00",
+      "stop": "2026-12-21T10:42:06+00:00",
+      "hours": 0.56,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Check company parameters"
+    },
+    {
+      "start": "2026-12-21T09:23:11+00:00",
+      "stop": "2026-12-21T10:08:25+00:00",
+      "hours": 0.75,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Check company parameters"
+    },
+    {
+      "start": "2026-12-19T13:46:06+00:00",
+      "stop": "2026-12-19T16:59:44+00:00",
+      "hours": 3.23,
+      "project": "SaaS",
+      "client": null,
+      "description": "Building the Keep the Town Lit concept"
+    },
+    {
+      "start": "2026-12-19T07:31:42+00:00",
+      "stop": "2026-12-19T08:58:19+00:00",
+      "hours": 1.44,
+      "project": "Demigos",
+      "client": "Demigos",
+      "description": "Microsoft training"
+    },
+    {
+      "start": "2026-12-19T04:27:10+00:00",
+      "stop": "2026-12-19T04:37:37+00:00",
+      "hours": 0.17,
+      "project": "Self R&D",
+      "client": null,
+      "description": "Strategy & next steps"
+    },
+    {
+      "start": "2026-12-19T01:40:06+00:00",
+      "stop": "2026-12-19T04:26:57+00:00",
+      "hours": 2.78,
+      "project": "Self R&D",
+      "client": null,
+      "description": "Strategy & next steps"
+    },
     {
       "start": "2026-12-18T17:42:34+00:00",
       "stop": "2026-12-18T18:11:14+00:00",
@@ -70,542 +430,6 @@
       "project": "Demigos",
       "client": "Demigos",
       "description": "Planning conference"
-    },
-    {
-      "start": "2026-12-17T13:44:31+00:00",
-      "stop": "2026-12-17T15:02:17+00:00",
-      "hours": 1.3,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop - present estimate"
-    },
-    {
-      "start": "2026-12-17T12:02:49+00:00",
-      "stop": "2026-12-17T13:43:50+00:00",
-      "hours": 1.68,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Microsoft training"
-    },
-    {
-      "start": "2026-12-17T11:51:53+00:00",
-      "stop": "2026-12-17T11:59:40+00:00",
-      "hours": 0.13,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-17T11:42:11+00:00",
-      "stop": "2026-12-17T11:51:52+00:00",
-      "hours": 0.16,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Microsoft training"
-    },
-    {
-      "start": "2026-12-17T11:34:12+00:00",
-      "stop": "2026-12-17T11:41:41+00:00",
-      "hours": 0.12,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-17T10:49:34+00:00",
-      "stop": "2026-12-17T11:05:24+00:00",
-      "hours": 0.26,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Microsoft training"
-    },
-    {
-      "start": "2026-12-17T10:27:40+00:00",
-      "stop": "2026-12-17T10:46:54+00:00",
-      "hours": 0.32,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-17T09:58:22+00:00",
-      "stop": "2026-12-17T10:03:36+00:00",
-      "hours": 0.09,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-17T09:26:05+00:00",
-      "stop": "2026-12-17T09:47:41+00:00",
-      "hours": 0.36,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop - review requirements"
-    },
-    {
-      "start": "2026-12-17T09:07:19+00:00",
-      "stop": "2026-12-17T09:26:02+00:00",
-      "hours": 0.31,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-17T09:03:42+00:00",
-      "stop": "2026-12-17T09:04:39+00:00",
-      "hours": 0.02,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-17T09:03:21+00:00",
-      "stop": "2026-12-17T09:03:27+00:00",
-      "hours": 0.0,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-17T08:58:31+00:00",
-      "stop": "2026-12-17T09:03:13+00:00",
-      "hours": 0.08,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Demigos finance"
-    },
-    {
-      "start": "2026-12-17T03:11:38+00:00",
-      "stop": "2026-12-17T04:24:56+00:00",
-      "hours": 1.22,
-      "project": "SaaS",
-      "client": null,
-      "description": "Building the Keep the Town Lit concept"
-    },
-    {
-      "start": "2026-12-16T17:37:22+00:00",
-      "stop": "2026-12-16T18:05:49+00:00",
-      "hours": 0.47,
-      "project": "SaaS",
-      "client": null,
-      "description": "Building the Keep the Town Lit concept"
-    },
-    {
-      "start": "2026-12-16T16:28:54+00:00",
-      "stop": "2026-12-16T16:38:25+00:00",
-      "hours": 0.16,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop - review requirements"
-    },
-    {
-      "start": "2026-12-16T14:58:05+00:00",
-      "stop": "2026-12-16T15:24:34+00:00",
-      "hours": 0.44,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Empathetics - catch up with Austin"
-    },
-    {
-      "start": "2026-12-16T12:55:05+00:00",
-      "stop": "2026-12-16T14:01:27+00:00",
-      "hours": 1.11,
-      "project": "Self R&D",
-      "client": null,
-      "description": "Playing games with Aline"
-    },
-    {
-      "start": "2026-12-16T12:05:05+00:00",
-      "stop": "2026-12-16T12:12:29+00:00",
-      "hours": 0.12,
-      "project": "Self R&D",
-      "client": null,
-      "description": "Prepare for a call with Aline"
-    },
-    {
-      "start": "2026-12-16T10:45:40+00:00",
-      "stop": "2026-12-16T11:57:16+00:00",
-      "hours": 1.19,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Send program to Jesse"
-    },
-    {
-      "start": "2026-12-16T10:33:27+00:00",
-      "stop": "2026-12-16T10:45:08+00:00",
-      "hours": 0.19,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Message Sweetgrass"
-    },
-    {
-      "start": "2026-12-16T10:29:12+00:00",
-      "stop": "2026-12-16T10:29:56+00:00",
-      "hours": 0.01,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Empathetics - review PR"
-    },
-    {
-      "start": "2026-12-16T10:23:19+00:00",
-      "stop": "2026-12-16T10:29:09+00:00",
-      "hours": 0.1,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-16T07:56:17+00:00",
-      "stop": "2026-12-16T10:23:06+00:00",
-      "hours": 2.45,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-16T04:20:02+00:00",
-      "stop": "2026-12-16T05:16:44+00:00",
-      "hours": 0.94,
-      "project": "SaaS",
-      "client": null,
-      "description": "Building the Keep the Town Lit concept"
-    },
-    {
-      "start": "2026-12-15T17:37:10+00:00",
-      "stop": "2026-12-15T18:04:01+00:00",
-      "hours": 0.45,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-15T17:31:43+00:00",
-      "stop": "2026-12-15T17:37:07+00:00",
-      "hours": 0.09,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Demigos finance"
-    },
-    {
-      "start": "2026-12-15T17:23:26+00:00",
-      "stop": "2026-12-15T17:31:26+00:00",
-      "hours": 0.13,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Ivan Dunskyi Private Call with Heather Havenwood"
-    },
-    {
-      "start": "2026-12-15T17:00:31+00:00",
-      "stop": "2026-12-15T17:23:25+00:00",
-      "hours": 0.38,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Ivan Dunskyi Private Call with Heather Havenwood"
-    },
-    {
-      "start": "2026-12-15T16:41:37+00:00",
-      "stop": "2026-12-15T17:00:19+00:00",
-      "hours": 0.31,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-15T16:26:21+00:00",
-      "stop": "2026-12-15T16:27:00+00:00",
-      "hours": 0.01,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Empathetics - review PR"
-    },
-    {
-      "start": "2026-12-15T16:24:15+00:00",
-      "stop": "2026-12-15T16:26:15+00:00",
-      "hours": 0.03,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Empathetics - review PR"
-    },
-    {
-      "start": "2026-12-15T16:23:02+00:00",
-      "stop": "2026-12-15T16:24:09+00:00",
-      "hours": 0.02,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-15T15:39:56+00:00",
-      "stop": "2026-12-15T16:22:52+00:00",
-      "hours": 0.72,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-15T15:34:33+00:00",
-      "stop": "2026-12-15T15:39:53+00:00",
-      "hours": 0.09,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Demigos finance"
-    },
-    {
-      "start": "2026-12-15T15:00:39+00:00",
-      "stop": "2026-12-15T15:34:31+00:00",
-      "hours": 0.56,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Q&A Call w/ Dave"
-    },
-    {
-      "start": "2026-12-15T13:38:59+00:00",
-      "stop": "2026-12-15T13:57:15+00:00",
-      "hours": 0.3,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Demigos finance"
-    },
-    {
-      "start": "2026-12-15T12:48:31+00:00",
-      "stop": "2026-12-15T13:38:46+00:00",
-      "hours": 0.84,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-15T12:15:49+00:00",
-      "stop": "2026-12-15T12:19:41+00:00",
-      "hours": 0.06,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-15T12:14:02+00:00",
-      "stop": "2026-12-15T12:15:22+00:00",
-      "hours": 0.02,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-15T12:11:58+00:00",
-      "stop": "2026-12-15T12:12:00+00:00",
-      "hours": 0.0,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-15T11:22:38+00:00",
-      "stop": "2026-12-15T12:05:22+00:00",
-      "hours": 0.71,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-15T11:08:34+00:00",
-      "stop": "2026-12-15T11:11:19+00:00",
-      "hours": 0.05,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-15T10:43:54+00:00",
-      "stop": "2026-12-15T11:06:10+00:00",
-      "hours": 0.37,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-15T10:31:19+00:00",
-      "stop": "2026-12-15T10:43:51+00:00",
-      "hours": 0.21,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Demigos marketing"
-    },
-    {
-      "start": "2026-12-15T10:27:15+00:00",
-      "stop": "2026-12-15T10:31:51+00:00",
-      "hours": 0.08,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-15T09:56:22+00:00",
-      "stop": "2026-12-15T10:18:59+00:00",
-      "hours": 0.38,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Demigos marketing"
-    },
-    {
-      "start": "2026-12-15T09:36:05+00:00",
-      "stop": "2026-12-15T09:48:32+00:00",
-      "hours": 0.21,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop estimate"
-    },
-    {
-      "start": "2026-12-15T09:31:52+00:00",
-      "stop": "2026-12-15T09:34:39+00:00",
-      "hours": 0.05,
-      "project": "Aquapark",
-      "client": null,
-      "description": "Girls"
-    },
-    {
-      "start": "2026-12-14T18:07:26+00:00",
-      "stop": "2026-12-14T19:01:32+00:00",
-      "hours": 0.9,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "SEO for AI governance"
-    },
-    {
-      "start": "2026-12-14T16:48:27+00:00",
-      "stop": "2026-12-14T16:58:15+00:00",
-      "hours": 0.16,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Conten plan for marketing"
-    },
-    {
-      "start": "2026-12-14T15:15:18+00:00",
-      "stop": "2026-12-14T16:48:09+00:00",
-      "hours": 1.55,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop requirements"
-    },
-    {
-      "start": "2026-12-14T15:03:23+00:00",
-      "stop": "2026-12-14T15:15:16+00:00",
-      "hours": 0.2,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop requirements"
-    },
-    {
-      "start": "2026-12-14T13:28:45+00:00",
-      "stop": "2026-12-14T13:42:14+00:00",
-      "hours": 0.22,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop requirements"
-    },
-    {
-      "start": "2026-12-14T12:26:19+00:00",
-      "stop": "2026-12-14T13:28:43+00:00",
-      "hours": 1.04,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Demigos finance"
-    },
-    {
-      "start": "2026-12-14T12:15:10+00:00",
-      "stop": "2026-12-14T12:26:08+00:00",
-      "hours": 0.18,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop requirements"
-    },
-    {
-      "start": "2026-12-14T09:24:20+00:00",
-      "stop": "2026-12-14T12:03:01+00:00",
-      "hours": 2.64,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop requirements"
-    },
-    {
-      "start": "2026-12-14T09:22:36+00:00",
-      "stop": "2026-12-14T09:22:53+00:00",
-      "hours": 0.0,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop requirements"
-    },
-    {
-      "start": "2026-12-13T05:51:09+00:00",
-      "stop": "2026-12-13T06:30:13+00:00",
-      "hours": 0.65,
-      "project": "Aquapark",
-      "client": null,
-      "description": "Girls"
-    },
-    {
-      "start": "2026-12-12T14:02:08+00:00",
-      "stop": "2026-12-12T15:18:42+00:00",
-      "hours": 1.28,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop requirements"
-    },
-    {
-      "start": "2026-12-12T13:56:25+00:00",
-      "stop": "2026-12-12T13:58:36+00:00",
-      "hours": 0.04,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop requirements"
-    },
-    {
-      "start": "2026-12-12T11:21:19+00:00",
-      "stop": "2026-12-12T11:43:52+00:00",
-      "hours": 0.38,
-      "project": "Aquapark",
-      "client": null,
-      "description": "Girls"
-    },
-    {
-      "start": "2026-12-12T08:48:03+00:00",
-      "stop": "2026-12-12T09:56:27+00:00",
-      "hours": 1.14,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Update education curriculum"
-    },
-    {
-      "start": "2026-12-12T08:29:34+00:00",
-      "stop": "2026-12-12T08:47:42+00:00",
-      "hours": 0.3,
-      "project": "Self R&D",
-      "client": null,
-      "description": "Next steps"
-    },
-    {
-      "start": "2026-12-12T08:07:37+00:00",
-      "stop": "2026-12-12T08:29:21+00:00",
-      "hours": 0.36,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Submit code to Alexey"
-    },
-    {
-      "start": "2026-12-11T10:35:33+00:00",
-      "stop": "2026-12-11T10:42:44+00:00",
-      "hours": 0.12,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Closing Scoop - interviews analysis"
-    },
-    {
-      "start": "2026-12-11T10:29:08+00:00",
-      "stop": "2026-12-11T10:35:09+00:00",
-      "hours": 0.1,
-      "project": "Demigos",
-      "client": "Demigos",
-      "description": "Demigos finance"
     }
   ]
 }
